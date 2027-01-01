@@ -1,6 +1,16 @@
 {
- "kind": "draft",
- "unit": [],
+ "kind": "final",
+ "unit": [
+  "5f34fa6c9a: no scene reader has read this stem",
+  "e95ef65cc6: no scene reader has read this stem",
+  "919d5e4f46: no scene reader has read this stem",
+  "d82e2935e3: no scene reader has read this stem",
+  "b11d8e9fad: no scene reader has read this stem",
+  "341997eb2d: no scene reader has read this stem",
+  "143e4f543b: no scene reader has read this stem",
+  "c974b3c023: no scene reader has read this stem",
+  "a8aecce7d4: no scene reader has read this stem"
+ ],
  "questions": {
   "1f475919f0": {
    "fail": [],
@@ -10,49 +20,47 @@
    ],
    "flag": []
   },
-  "5375c3f0fb": {
+  "5f34fa6c9a": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(158>85)"
+    "voice: too_long(165>85)"
    ],
    "flag": []
   },
-  "f5c72295f5": {
+  "e95ef65cc6": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(194>85)"
+    "voice: too_long(196>85)"
    ],
    "flag": []
   },
-  "cde2f2b496": {
+  "919d5e4f46": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(163>85)"
+    "voice: too_long(193>85)"
    ],
    "flag": []
   },
-  "5b9ff9e6a3": {
+  "d82e2935e3": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(168>85)"
+    "voice: too_long(159>85)"
    ],
    "flag": []
   },
-  "e4b98c9d49": {
+  "b11d8e9fad": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(184>85)"
+    "voice: too_long(188>85)"
    ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): onc"
-   ]
+   "flag": []
   },
-  "74886af6c6": {
+  "341997eb2d": {
    "fail": [],
    "warn": [],
    "info": [
@@ -60,32 +68,30 @@
    ],
    "flag": []
   },
-  "3eeb23afa0": {
+  "143e4f543b": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(176>85)"
-   ],
-   "flag": [
-    "root_echo: only the key shares with the stem the word root(s): king"
-   ]
-  },
-  "f2ccb79e04": {
-   "fail": [],
-   "warn": [],
-   "info": [
-    "voice: too_long(180>85)"
+    "voice: too_long(175>85)"
    ],
    "flag": []
   },
-  "9bf38b5212": {
+  "c974b3c023": {
    "fail": [],
    "warn": [],
    "info": [
-    "voice: too_long(142>85)"
+    "voice: too_long(169>85)"
+   ],
+   "flag": []
+  },
+  "a8aecce7d4": {
+   "fail": [],
+   "warn": [],
+   "info": [
+    "voice: too_long(196>85)"
    ],
    "flag": []
   }
  },
- "n_fail": 0
+ "n_fail": 9
 }
