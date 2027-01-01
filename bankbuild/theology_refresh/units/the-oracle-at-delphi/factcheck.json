@@ -1,0 +1,518 @@
+{
+ "unit": "the-oracle-at-delphi",
+ "questions": {
+  "34f3944455": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: Apollo had done people a service, and he was sent away all the same",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomericHymns1.html",
+     "note": "Hymn 3.300-304: the serpent did \"great mischief to men upon earth, to men themselves and to their thin-shanked sheep\", so killing it was a service. That he had to go away to be made clean: Aelian 3.1, Plutarch, Pausanias, Statius (see below). The key holds whoever sent him. If the stem is mended as proposed below, \"and he had to go away all the same\" fits it better."
+    },
+    {
+     "claim": "The serpent killed people and their sheep; \"it\"",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomericHymns1.html",
+     "note": "Hymn 3.300-304 and 355-362. The hymn has a SHE (\"the bloated, great she-dragon\"); Hyginus, Statius and most later writers have a HE. \"It\" is right, and holds for all of them."
+    },
+    {
+     "claim": "He shot it dead with his arrows; he meant to have his oracle there",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/HomericHymns1.html",
+     "note": "Hymn 3.287-293 (\"In this place I am minded to build a glorious temple to be an oracle for men\"), 357. One arrow in the hymn, many in Ovid, a hundred in Simonides. In the hymn the temple is laid out before the killing; the stem gives no order, so it holds."
+    },
+    {
+     "claim": "\"So his father, Zeus, sent him far away, as many of them told it\"",
+     "result": "error",
+     "source": "https://penelope.uchicago.edu/aelian/varhist3.html",
+     "note": "MANY tell that he went away to be made clean, but only ONE old writer whom I could find says that Zeus sent him: Aelian 3.1, who gives it as what the Thessalians say (\"by Jupiter's command purified\", at Tempe). (The page would not open for me; the words come from a search result that quotes it.) Plutarch, Greek Questions 12, has him flee \"as needing purification by reason of the slaughter\", and nobody sends him. Plutarch, On the Failure of Oracles 15 and 21: he flees, or is banished, by nobody named. Pausanias 2.7.7: he and Artemis \"came to Aegialea to obtain purification\", then went to Carmanor in Crete, again of their own will. Statius, Thebaid 1.561 ff: to King Crotopus at Argos. Zeus as the sender is otherwise in modern handbooks (Grokipedia and Wikipedia on Python, the latter with no source). FIX: \"So he had to go far away, as many of them told it, and some said that his father, Zeus, had sent him. Only when he had been made clean of the blood could he come back and speak at Delphi.\" Then the wrong choice \"sent away by his father\" still has its ground in the stem."
+    },
+    {
+     "claim": "Only when he had been made clean could he come back and speak at Delphi",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg092/perseus-eng3/21",
+     "note": "On the Failure of Oracles 21: he came back cleansed, \"pure and truly the Radiant One\", and took over the oracle, which Themis had guarded. Aelian 3.1 has the same order."
+    },
+    {
+     "claim": "In Athens: he must leave the country for a time, \"and be made clean before he comes home\"",
+     "result": "error",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0014/tlg023/perseus-eng2/61-80",
+     "note": "The time away is right, and the order of the cleansing is not. Demosthenes 23.72: the man convicted of killing without meaning to leaves by a set road, stays away until he is reconciled with a relative of the dead man, and THEN the law lets him return \"in a certain manner\" and \"instructs him to make sacrifice and to purify himself\". In Athens the cleansing belongs to the homecoming. (Plato, Laws 9.865, puts a cleansing before the year away, but those are laws for a city that he made up.) FIX: \"He must leave the country for a time, and be made clean when he comes home.\""
+    },
+    {
+     "claim": "A friend killed by accident on a hunt falls under that law",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0014/tlg023/perseus-eng2/41-60",
+     "note": "Demosthenes 23.53-55 lists the accidents that need no exile: in an athletic contest, by mistake in battle, in a fight on the road. Hunting is not on the list, so the ordinary law holds. Do not change the hunt into a game or a war."
+    },
+    {
+     "claim": "Wrong: sent by his father; had meant to kill; came back and was honored",
+     "result": "ok",
+     "source": "https://www.theoi.com/Ther/DrakainaPython.html",
+     "note": "All three are true of the story (the first by Aelian), and none meets \"I meant no harm\". No teller gives one of them as the reason why a killer must be cleansed."
+    },
+    {
+     "claim": "Context: the stain \"came with the blood, whoever had shed it and for whatever reason\"",
+     "result": "error",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0014/tlg020/perseus-eng2/158",
+     "note": "Too flat for Athens, the city that the stem names. Demosthenes 20.158: Draco set down the cases in which a killing is just, and called the man who did it \"free from taint\". Andocides 1.96-97: whoever kills a tyrant is without sin and suffers no defilement. FIX: \"It came with the blood, even when no harm was meant, and the rules for washing it off were said to come from Delphi itself.\""
+    },
+    {
+     "claim": "Context: the rules were said to come from Delphi; in Plutarch's book one man calls it absurd",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg092/perseus-eng3/15",
+     "note": "Plato, Laws 9.865: cleansed \"as the Delphic rule on this matter directs\". Plutarch, On the Failure of Oracles 15: Cleombrotus calls it \"utterly ridiculous\" that Apollo, \"after slaying a brute creature\", should flee to the ends of Greece to be cleansed."
+    },
+    {
+     "claim": "Other tellings",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/AeschylusEumenides.html",
+     "note": "Aeschylus, Eumenides 1-19: the place came to Apollo as a birth gift from Phoebe, with no fight. No choice uses it, and the question is tied to its own version. The ministry page on Delphi sends him to the Hyperboreans to be cleansed: one more reason to name no place."
+    }
+   ]
+  },
+  "0209cbe385": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: both let go at once from the two ends of the earth, and where they met",
+     "result": "ok",
+     "source": "https://laudatortemporisacti.blogspot.com/2005/08/navel-gazing.html?m=1",
+     "note": "The old note on Pindar, Pythian 4.6: Zeus, wishing to find the middle of the world, \"let fly eagles of equal speed from west and east\", and they met at Pytho. Strabo 9.3.6, who gives it as a tale told by Pindar: set free by Zeus, one from the west and one from the east (\"some say crows\"). Claudian 16.11-16: two eagles \"of equal flight from the East and from the West\", whose ways met over Parnassus. Plutarch, On the Failure of Oracles 1: eagles or swans, from the ends of the earth toward its center."
+    },
+    {
+     "claim": "They flew equally fast, and were let go at once",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Omphalos_of_Delphi",
+     "note": "Equal speed is in the old note and in Claudian. \"At once\" is not said there in so many words, but the test needs it, and Wikipedia has it. Fair."
+    },
+    {
+     "claim": "Wrong: both at once around the shore of the ocean, and where they met",
+     "result": "uncertain",
+     "source": "https://delphi.culture.gr/archaelogical-site/site-history",
+     "note": "No old writer has it, but it is very near to a modern telling that many know. The Greek ministry's own page on Delphi: \"he let loose two eagles, the first flying towards the East and the second towards the West. The two eagles met above Delphi.\" National Geographic: two eagles \"flying in opposite directions across the sky\". Two birds that set out from one place, go around the world in opposite directions and meet: that is this choice, but for the word \"shore\". Whoever learned it so will take it, and can point to a good page. FIX: change the choice, for example \"He let both go at once over the ocean, and saw which one found land first\". No teller has that."
+    },
+    {
+     "claim": "Wrong: from his own mountain, which came back first; straight up, until they could see the whole earth",
+     "result": "ok",
+     "source": "https://laudatortemporisacti.blogspot.com/2005/08/navel-gazing.html?m=1",
+     "note": "No teller has either. The modern telling above lets them go from one place, but they meet, and nobody waits for the first to come back."
+    },
+    {
+     "claim": "A stone was set up there, called the navel of the earth",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/10.16.3",
+     "note": "Pausanias 10.16.3: of white marble; the Delphians say that it is \"the center of all the earth\". Some tie the stone to the one that Cronus swallowed, or to the serpent's grave; the stem says neither."
+    },
+    {
+     "claim": "In the oldest Greek stories the earth is flat and round, with the ocean around it; treasure houses beside the road",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Delphi",
+     "note": "The cities built them to hold their gifts and to show wealth and piety. \"Filled them with gold\" is a little narrow (gold, silver, bronze, statues); \"filled them with gifts of gold and silver\" would be exact. Not an error."
+    },
+    {
+     "claim": "Context: east and west; Epimenides asked the oracle, got an unclear answer, and gave up",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg092/perseus-eng3/1",
+     "note": "Plutarch: a vague and ambiguous answer; then the two verses \"Now do we know that there is no mid-centre of earth or of ocean; / Yet if there be, it is known to the gods, but is hidden from mortals.\""
+    }
+   ]
+  },
+  "a0563f7522": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: a time when Apollo did not get his wish",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses1.html",
+     "note": "Met. 1.557-565: \"Although thou canst not be my bride, thou shalt be called my chosen tree.\" Ovid names the crowns of Roman generals there, and not those of Delphi; but the link to the winners at Delphi is in Pausanias 10.7.8: the crown is laurel, he thinks, for no other reason than that Apollo fell in love with the daughter of Ladon. https://cts.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/10.7.8"
+    },
+    {
+     "claim": "Wrong: a day when Apollo drove out a serpent",
+     "result": "error",
+     "source": "https://en.wikipedia.org/wiki/Pythian_Games",
+     "note": "Half right, and by two roads. (1) The stem itself says that the games were held in memory of that day, so a crown won at them recalls it too: \"the winner got it at the serpent's games\" is a fair answer. (2) Another old telling ties the laurel crown to the killing itself: Apollo, cleansed at Tempe of the serpent's blood, crowned himself with the laurel of Tempe, and the winners at Delphi are given a crown of the same laurel (Aelian 3.1); Wikipedia too has the winners' laurel fetched from Tempe. \"By this story\" shuts it out only for a careful reader. FIX: take it out. In its place, for example \"A promise to Apollo that Daphne broke\" (37 characters; she promised nothing; it is Cassandra's story), or \"A quarrel of Apollo's with a river god\" (38; there is none in Ovid)."
+    },
+    {
+     "claim": "Wrong: a love that Daphne came to feel too late",
+     "result": "uncertain",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses1.html",
+     "note": "Ovid does not say so, but his last lines leave the door open, and the translation on this very page opens it wide: \"and it seemed to him her graceful nod gave answer to his love\" (1.566-567; the Latin has the laurel nod, \"adnuit\", and seem to shake its top like a head). A reader of that page can defend the choice. Ovid also has the line that shuts it: Apollo \"fondly kissed the wood that shrank from every kiss\" (1.556). FIX: put it in the stem after \"and she was a laurel tree\": \"When he kissed the bark, even the wood shrank away from him.\" (The stem has room: it stands at 891 of 1,100.)"
+    },
+    {
+     "claim": "Wrong: a race that Daphne ran faster than a god",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses1.html",
+     "note": "1.530-542: he was faster and gained on her."
+    },
+    {
+     "claim": "The games were held in memory of the killing of the serpent; no laurel in the world at first",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses1.html",
+     "note": "1.445-451: founded so that time should not hide the fame of the deed; the first winners had crowns of oak leaves, for \"The laurel then was not created\". Others say that the games were a penance, or funeral games for the serpent (Hyginus 140); the stem does not shut that out."
+    },
+    {
+     "claim": "Daphne: daughter of a river god, a huntress, wanted no husband, begged her father to change her shape; roots and leaves",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses1.html",
+     "note": "1.452-552. In this translation she calls on her father and then on the Earth too; the usual Latin text has the father alone (\"fer, pater, opem\"). Pausanias has another river (Ladon) for her father, and the stem names none."
+    },
+    {
+     "claim": "Context: Apollo laughed at Cupid's bow; the gold arrow and the one of lead; he wore the leaves ever after",
+     "result": "ok",
+     "source": "https://www.theoi.com/Text/OvidMetamorphoses1.html",
+     "note": "1.454-473 and 557-565."
+    }
+   ]
+  },
+  "b590f94f8f": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: the god gave her the thought, and the words were her own",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/7",
+     "note": "Theon: \"let us not believe that the god has composed them\"; \"nor the utterance of it, nor the diction, nor the metre, but all these are the woman's\"; \"he puts into her mind only the visions, and creates a light in her soul\"."
+    },
+    {
+     "claim": "The visitor's complaint",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/5",
+     "note": "Diogenianus: \"the god is Leader of the Muses\", so his oracles should \"surpass Hesiod and Homer\", yet most \"are full of metrical and verbal errors\"."
+    },
+    {
+     "claim": "In Plutarch's own time: a poor farmer's daughter, an honest life, taught no art",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/22",
+     "note": "Of honest birth, a life \"in all respects proper\", \"brought up in the home of poor peasants\", bringing with her no \"technical skill\"."
+    },
+    {
+     "claim": "Wrong: the god made his verses plain, so that farmers could follow them",
+     "result": "uncertain",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/24-25",
+     "note": "It does not explain the MISTAKES, and Theon does not say it of the bad verses. But in the same book (chapter 24) he does say that the god later took verse, strange words and vagueness out of his oracles, and made them plain, so that those who asked could understand (\"intelligible and convincing\"), as kings speak with common people. That is his answer to another question, why the verses STOPPED. A reader of Plutarch could call this choice half true. Light. FIX if the question is opened anyway: \"The god put the mistakes there, to see who was listening closely\". No speaker says that."
+    },
+    {
+     "claim": "Wrong: kept his best verses for poets like Homer; was teaching her to make verses",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/22",
+     "note": "No speaker says either. Chapter 22 uses Homer only to show that one person is made for one thing and another for another."
+    },
+    {
+     "claim": "Nobody offers another answer that stands among the choices",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/24-25",
+     "note": "Sarapion (5): the verses must be good, and we judge them badly. Chapter 25: poets who sat near the shrine wove her words into verse. Modern pages: a priest did it. None is a choice. Keep them out in any repair."
+    },
+    {
+     "claim": "The Pythia: a woman of the town, a three-legged stool, the inmost room",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Pythia",
+     "note": "They \"were all natives of Delphi\"; the tripod; the adyton."
+    },
+    {
+     "claim": "Context: a breath out of the rock, laurel, a trance; a girl at first, later a woman past fifty",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Pythia",
+     "note": "The sources disagree, as the context says. The age: Diodorus 16.26, in Wikipedia, Pythia."
+    }
+   ]
+  },
+  "0fc1ed5dda": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: the Greeks have peace, and nothing worse to ask about",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/28",
+     "note": "\"There is, in fact, profound peace and tranquillity; war has ceased\"; \"no wanderings of peoples, no civil strifes, no despotisms\", nor other ills in Greece that need strong remedies."
+    },
+    {
+     "claim": "Theon \"is well content with these small questions\"",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/28",
+     "note": "His words: \"I am well content with the settled conditions prevailing at present, and I find them very welcome, and the questions which men now put to the god are concerned with these conditions.\" So what he welcomes is the state of things that the questions are about. The stem is a fair short form. Closer, if it is opened anyway: \"Theon says that he, for his part, is well content.\" Theon is the speaker: he takes up the subject in the stretch of chapters 17 to 21, and nobody else speaks after him."
+    },
+    {
+     "claim": "The three questions, the crops and the herds",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/28",
+     "note": "\"if one ought to marry, or to start on a voyage, or to make a loan\"; cities ask about \"the yield from crops, the increase of herds, and public health\". All three examples are Plutarch's own."
+    },
+    {
+     "claim": "What was asked in the old days: wars, a city torn in two, people driven from home",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/26",
+     "note": "Chapters 26 and 28: strong cities, kings and despots asked what they should do; wars, civil strife and wandering peoples are what nobody has to ask about now."
+    },
+    {
+     "claim": "Wrong: no trouble is too small for a god to care about",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/28",
+     "note": "Neither Theon nor any other speaker says it, in 28, 29 or 30. He calls them \"slight and commonplace matters\". In On the Failure of Oracles 7 a man even scolds the people who bring such questions, and nobody answers him with this."
+    },
+    {
+     "claim": "Wrong: plain Greeks trust the god as much as kings once did",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/29",
+     "note": "Chapter 29 says that the oracle has never been proved false, and that Greeks and foreigners fill it with gifts. That is about its standing, and he does not draw it from the small questions. False as an answer to \"what do they show him\"."
+    },
+    {
+     "claim": "Wrong: the great questions were all answered long ago",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/28",
+     "note": "Nobody says it."
+    },
+    {
+     "claim": "Context: no wars, no tyrants; Rome ruled Greece; only a show-off would answer in verse",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/28",
+     "note": "To put a question that wants \"a simple short answer\" into verse is the work of \"an ambitious pedant\"."
+    },
+    {
+     "claim": "Plutarch a priest at Delphi about 1,900 years ago",
+     "result": "ok",
+     "source": "https://grokipedia.com/page/Delphi",
+     "note": "One of the two priests from about AD 95."
+    }
+   ]
+  },
+  "b29b3caaf5": {
+   "verdict": "error",
+   "checks": [
+    {
+     "claim": "Key: to keep a king's anger from falling on the people of his temple",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/26",
+     "note": "It was no gain to the people of the oracle \"to vex and provoke these men\" with \"many of the things that they did not wish to hear\"; the god uses mortals, \"whom it is his duty to care for and protect\", so that they shall \"not lose their lives at the hands of wicked men\". Theon is the speaker; \"by Plutarch's account\" is fair."
+    },
+    {
+     "claim": "Other Greeks: a riddle as a place to hide in",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/24-25",
+     "note": "Chapter 25: people came \"to look with suspicion upon metaphors, riddles, and ambiguous statements\", as \"secluded nooks of refuge devised for furtive withdrawal and retreat for him that should err in his prophecy\". \"Some Greeks\" are people of Plutarch's own time or a little before, named by nobody. Fair."
+    },
+    {
+     "claim": "Strong cities, kings, men who had seized power; he had nothing to fear from them; he would not stay silent",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/26",
+     "note": "\"powerful States and kings and despots, who cherished no moderate designs\"; \"he is not willing to keep the truth unrevealed\". That the god fears nobody lies in the line of Euripides that Plutarch turns around here (Phoenician Women 958-959: Phoebus should have been man's only prophet, \"for he fears no one\"). \"He would not lie\" is not said in this chapter in so many words, but it is his meaning."
+    },
+    {
+     "claim": "Wrong: to make a king think again before he did what he wanted",
+     "result": "uncertain",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg090/perseus-eng3/6-7",
+     "note": "Not in chapter 26. But in ANOTHER of Plutarch's books on Delphi (On the E at Delphi 6) the same Theon gives a second reason for the riddles: \"when the god gives out ambiguous oracles, he is promoting and organizing logical reasoning\". To make people think is a real reason of Plutarch's, and the stem says only \"in one of his books\". No king is in it, and it is about training the mind, so the choice is not quite that; but it is too near. FIX: change it, for example \"To make a king send again, with richer gifts, for a plain answer\" (nobody in Plutarch says that). Do not bring in \"to make people think\" or \"to keep it from his enemies\": the second is in chapter 26 itself."
+    },
+    {
+     "claim": "Wrong: to show a proud king that he was not as wise as a god; to let him bring himself down",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/26",
+     "note": "Chapters 25, 26 and 30 say nothing of punishing or humbling anyone."
+    },
+    {
+     "claim": "Context: \"Anyone who gave his mind to it could still find out what was meant\"",
+     "result": "error",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/26",
+     "note": "Plutarch says nearly the opposite of \"anyone\": there were things that despots should fail to understand and that enemies should not learn beforehand, so the riddle \"concealed the communication so far as others were concerned\", and \"did not escape the persons involved\" nor mislead \"those that had need to know and who gave their minds to the matter\". FIX: \"Those whom it concerned could still find out what was meant, if they gave their minds to it.\""
+    },
+    {
+     "claim": "Context: people who can be killed; the ray of light; the sharpness taken out",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0007/tlg091/perseus-eng3/26",
+     "note": "\"like a ray of light\"; he \"did away with its repellent harshness\". (He says \"mortal men\", in the sense of human beings; the stem's \"men and women\" is fair.)"
+    }
+   ]
+  },
+  "c024ef8d6e": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: an oracle that knew nothing might still have been right",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/1.46-1.49/mcly",
+     "note": "1.48: he \"thought of something which it would be impossible to discover or to conceive of\". So the point of the strange deed was that no one could guess it."
+    },
+    {
+     "claim": "Several oracles, some far across the sea",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/1.46-1.49/mcly",
+     "note": "Delphi, Abae, Dodona, Amphiaraus, Trophonius, Branchidae near Miletus, and Ammon in Libya."
+    },
+    {
+     "claim": "The hundredth day, and how it was fixed",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/1.46-1.49/mcly",
+     "note": "1.47: they counted the days from their leaving Sardis, and asked on the hundredth."
+    },
+    {
+     "claim": "A tortoise and a lamb, boiled together himself, bronze pot and bronze lid",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/1.46-1.49/mcly",
+     "note": "1.48: \"boiled them together himself in a caldron of bronze\", with \"a cover of bronze over them\"."
+    },
+    {
+     "claim": "Wrong: his officials would have known; he might have forgotten; no offering",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/1.46-1.49/mcly",
+     "note": "Herodotus has no word of secrecy, of forgetting, or of a sacrifice. That the officials would have known is true, but it would do no harm, and the context says why."
+    },
+    {
+     "claim": "\"no king of his day was richer\"",
+     "result": "uncertain",
+     "source": "https://en.wikipedia.org/wiki/Croesus",
+     "note": "I found no old writer who says it, and nobody who weighs him against the kings of Babylon and Egypt of his day. What is certain is that his name became the word for a rich man, and some modern pages call him the richest. FIX: \"and he was famous for his riches.\""
+    },
+    {
+     "claim": "Context: the priestess smelled the tortoise boiling with the lamb; he bowed down and believed",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/1.46-1.49/mcly",
+     "note": "1.47-48; he \"did worship to the god and accepted the answer\". Herodotus adds that he held Amphiaraus's answer to be true as well, so nothing may say that Delphi alone was right."
+    }
+   ]
+  },
+  "ee9e7887c2": {
+   "verdict": "uncertain",
+   "checks": [
+    {
+     "claim": "Key: which empire it was going to be",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/1.86-1.91/mcly",
+     "note": "1.91: \"he ought to have sent and asked further whether the god meant his own empire or that of Cyrus\"."
+    },
+    {
+     "claim": "The answer: he would destroy a great empire",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/1.53/mcly",
+     "note": "1.53. Two oracles said it, Delphi and that of Amphiaraus. The same answer told him to find out who were the strongest of the Greeks and make them his friends; the stem leaves that out, and does no harm by it. Herodotus has no river in the answer, and neither has the stem."
+    },
+    {
+     "claim": "\"he trusted it more than any other\"",
+     "result": "uncertain",
+     "source": "https://lexundria.com/hdt/1.53/mcly",
+     "note": "Not what Herodotus says at this point. In 1.49 he holds the oracle of Amphiaraus to be true as well, and in 1.53 he sends his question and his gifts to both, \"considering that these are the only true Oracles among men\". Delphi did get the greatest gifts, so it is not plainly false. FIX: \"He had tested it, and he was sure that it told the truth.\""
+    },
+    {
+     "claim": "Overjoyed; two gold coins to every man in Delphi; he marched",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/1.50-1.56/mcly",
+     "note": "1.54: \"two staters of gold for each man\". The question about the mule and the search for Greek friends come before the march; the stem does not say otherwise."
+    },
+    {
+     "claim": "His complaint and the reply",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/1.86-1.91/mcly",
+     "note": "1.90-91: he sent his chains to ask if the god felt no shame; the reply: he had not understood, and had not asked again."
+    },
+    {
+     "claim": "Wrong: when it would fall; how to bring it down; who would rule afterward",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/1.86-1.91/mcly",
+     "note": "The oracle names one thing only that he should have asked. Cicero, On Divination 2.115-116, tells of the same answer (true whichever empire fell, and in his view never given at all), and names no question that he should have asked."
+    },
+    {
+     "claim": "Context: the city taken, the fire, Solon's name, spared, the fault his own",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/1.86-1.91/mcly",
+     "note": "1.86-87 and 1.91. \"In Herodotus's telling\" is needed: Bacchylides has him carried off by the god, and Xenophon has no fire."
+    }
+   ]
+  },
+  "5a67ee15bf": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: his mother was a Mede, and his father was a Persian",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/1.91/mcly",
+     "note": "1.91: \"Cyrus was in fact this mule\", \"born of parents who were of two different races\": his mother of \"nobler descent\", a Median and the daughter of Astyages; his father a Persian, \"one of a race subject to the Medes\", and \"inferior in all respects\". The difference of rank is a second half of the likeness (a mare and an ass), but \"two different races\" is the reason that Herodotus puts first, and the context tells the rest. The key need not say it."
+    },
+    {
+     "claim": "The words of the oracle",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/1.50-1.56/mcly",
+     "note": "1.55: when a mule is monarch of the Medes, flee, stay not, \"and be not ashamed to be called a coward\". The stem is a fair plain form."
+    },
+    {
+     "claim": "He asked how long his family would rule; nothing pleased him so much",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/1.50-1.56/mcly",
+     "note": "He asked \"whether his monarchy would endure for a long time\" (1.55), and took the answer to mean that he \"and his heirs would never cease from their rule\" (1.56). \"His family\" is fair."
+    },
+    {
+     "claim": "Cyrus had not long before taken the throne of the Medes from his own grandfather",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/1.127-1.130/mcly",
+     "note": "1.107-108: Mandane, daughter of King Astyages, and Cambyses the Persian. 1.127-130: Cyrus beats Astyages and rules. 1.46: that fall is what sets Croesus thinking, so it came before the oracles. Nicolaus of Damascus, from Ctesias, makes Cyrus the son of poor parents and no kin of the king; the stem names Herodotus, and that is needed."
+    },
+    {
+     "claim": "A mule is the foal of a donkey and a horse",
+     "result": "ok",
+     "source": "https://en.wikipedia.org/wiki/Mule",
+     "note": "A male donkey and a mare."
+    },
+    {
+     "claim": "Wrong: stubborn; strong, with two kingdoms on his back; rode into the city on a mule",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/1.91/mcly",
+     "note": "None is in Herodotus, and I found none in any other telling."
+    },
+    {
+     "claim": "Context: a princess of the Medes, and a people whom the Medes then ruled",
+     "result": "ok",
+     "source": "https://lexundria.com/hdt/1.107-1.108/mcly",
+     "note": "Cambyses stood \"much below a Mede of middle rank\"."
+    }
+   ]
+  },
+  "0d587a5fac": {
+   "verdict": "ok",
+   "checks": [
+    {
+     "claim": "Key: he had let the god see that he did not trust him",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0032/tlg007/perseus-eng2/7.2",
+     "note": "Cyropaedia 7.2.16-17: \"instead of asking the god for the particular favour I needed, I proceeded to put him to the test, to see if he could tell the truth\"; even men, \"if they are gentlemen—to say nothing of a god\", when they find that they are mistrusted, \"have no love for those who mistrust them\"."
+    },
+    {
+     "claim": "Who says it, to whom and when",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0032/tlg007/perseus-eng2/7.2",
+     "note": "Croesus to Cyrus, on the day after Sardis fell, when Cyrus asks what came of the answers from Delphi. The test lies years back, before he had asked about sons. \"First mistake\" fits: \"In the first place\", and wrong \"from the very beginning\"."
+    },
+    {
+     "claim": "The true answer: the god knew what he was doing far away",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0032/tlg007/perseus-eng2/7.2",
+     "note": "\"he knew even about the gross absurdities I was engaged in, far as I was from Delphi\"."
+    },
+    {
+     "claim": "The gifts were sent to make up for it",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0032/tlg007/perseus-eng2/7.2",
+     "note": "At first the god \"did not even answer\" him; he sent \"many offerings of gold and many of silver\" and \"very many victims\", until he had \"propitiated him, as I thought\"."
+    },
+    {
+     "claim": "Wrong: had sent servants; had asked before he gave; so small a thing",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0032/tlg007/perseus-eng2/7.2",
+     "note": "He names none of them. Nearest is the last: he does blame himself for testing the god INSTEAD OF asking for what he needed. That is not \"so small a thing\", and the stem's \"any honorable man would have been offended\" points to the mistrust. Do not reword this choice toward \"he had asked for nothing that he needed\": that would be half right."
+    },
+    {
+     "claim": "Another mistake that he names",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0032/tlg007/perseus-eng2/7.2",
+     "note": "Later on he says that he did not know himself (the god's \"Knowing thyself, O Croesus\"). It is not among the choices, and philosophy owns it."
+    },
+    {
+     "claim": "Context: no blame for the god; Herodotus has nothing to say against the test",
+     "result": "ok",
+     "source": "https://cts.perseids.org/read/greekLit/tlg0032/tlg007/perseus-eng2/7.2",
+     "note": "\"I have no fault to find with the god.\" Herodotus 1.46-49 tells the test without a word of blame. In Plutarch, On the Failure of Oracles 7, a speaker calls people shameless who make trial of the god, so Xenophon is not alone."
+    }
+   ]
+  }
+ },
+ "unit_notes": "Ten read against the old writers in translation. Three errors (34f3944455, a0563f7522, b29b3caaf5), four uncertain (0209cbe385, b590f94f8f, c024ef8d6e, ee9e7887c2), three ok. Every key stands. The most pressing: in a0563f7522 the serpent is a second fair answer. Only Aelian among the old writers was found to say that Zeus sent Apollo away. Not opened for me: Aelian 3.1 at penelope.uchicago.edu (its words come from a search result that quotes it) and A. B. Cook's Zeus. Strabo 9.3.6, the old note on Pindar and Claudian were read in a page that quotes them in translation. facts.md F38 is right that Cyrus took the throne before Croesus tested the oracles."
+}
